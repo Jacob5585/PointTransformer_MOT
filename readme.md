@@ -3,6 +3,9 @@ Author: Jacob Cormier
 This repository contains Point Transformer from Pointcept, and a modified version and a 3D Multiple Object Tracking pipeline using NuScene mini dataset
 
 ### Setup:
+```git clone https://github.com/Jacob5585/PointTransformer_MOT.git```
+```cd PointTransformer_MOT```
+
 ```mkdir ../Pointcept```  
 Clone pointcept to the "Pointcept" direcotry  
 Follow Pointcept env setup
