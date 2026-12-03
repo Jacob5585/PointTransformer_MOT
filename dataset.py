@@ -1,11 +1,5 @@
 """
-nuScenes dataset for 3D detection + tracking with Point Transformer.
-
 DATASET CONTRACT
-----------------
-To add another dataset later, write a class with the same interface and the
-detector / tracker / train / test / visualize files will work unchanged.
-
 Attributes:
     class_names      list of str, index 0 must be "background"
     scene_names      list of str

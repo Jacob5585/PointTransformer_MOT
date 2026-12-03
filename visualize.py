@@ -1,9 +1,9 @@
 """
 Renders a bird's-eye-view animation of the tracking results saved by test.py.
 
-  gray points        lidar points
-  white dashed boxes ground truth
-  colored boxes      tracked objects, labeled "<class> <track id>", with a short trail
+gray points        lidar points
+white dashed boxes ground truth
+colored boxes      tracked objects, labeled "<class> <track id>", with a short trail
 
 The same track id always has the same color, so id switches show up as color changes.
 

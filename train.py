@@ -1,7 +1,7 @@
 """
 Trains the Point Transformer detector.
 
-Run:  python train.py
+Run:  python train.py --output_dir outputs --config configs
 Saves outputs/last.pth every epoch and outputs/best.pth for the lowest validation loss.
 """
 

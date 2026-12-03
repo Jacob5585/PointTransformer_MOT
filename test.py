@@ -2,7 +2,7 @@
 Runs detection + tracking on every validation scene, prints tracking metrics and
 saves everything needed for visualization.
 
-Run:  python test.py --checkpoint outputs --results outputs
+Run:  python test.py --config configs --output_dir outputs --checkpoint outputs/best.pth
 """
 
 import argparse
