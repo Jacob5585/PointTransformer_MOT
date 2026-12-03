@@ -1,0 +1,7 @@
+MOTA: -0.2867
+MOTP_meters: 0.7083
+ground_truth_boxes: 2375
+matches: 775
+false_negatives: 1600
+false_positives: 1221
+id_switches: 235
