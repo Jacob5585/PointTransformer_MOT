@@ -4,11 +4,12 @@ This repository contains Point Transformer from Pointcept, and a modified versio
 
 ### Setup:
 ```git clone https://github.com/Jacob5585/PointTransformer_MOT.git```  
-```cd PointTransformer_MOT```  
 
-```mkdir ../Pointcept```  
 Clone pointcept to the "Pointcept" direcotry  
-Follow Pointcept env setup
+```git clone https://github.com/Pointcept/Pointcept.git```  
+Follow Pointcept env setup  
+
+```cd PointTransformer_MOT```  
 
 ```
 conda install -c conda-forge quaternion
